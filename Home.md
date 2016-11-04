@@ -10,5 +10,6 @@ here is the guide -> go there manually
 
 > https://github.com/YOUR-USERNAME/YOUR-REPOSITORY/settings And Delete!!!!
 
-11/4/2016 1:07 PM 
+11/4/2016 1:07 PM --
+
 Add markdown for all I need to do writing in Github
